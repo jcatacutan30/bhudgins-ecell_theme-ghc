@@ -149,7 +149,7 @@ class GHCProduct extends Product
         if (!$this->hasData('media_gallery_images')) {
             $this->setData('media_gallery_images', $this->_collectionFactory->create());
         }
-        
+
         if (!$this->getData('media_gallery_images')->count() && is_array($this->getMediaGallery('images'))) {
             $images = $this->getData('media_gallery_images');
             foreach ($this->getMediaGallery('images') as $image) {
@@ -164,8 +164,12 @@ class GHCProduct extends Product
                 $image['id'] = $image['value_id'];
                 $image['path'] = $directory->getAbsolutePath($this->getMediaConfig()->getMediaPath($image['file']));
                 $images->addItem(new \Magento\Framework\DataObject($image));
+
+                echo 'BOBBYHUDGINS:' . $image['url'];
             }
             $this->setData('media_gallery_images', $images);
         }
+
+
         return $this->getData('media_gallery_images');
     }
