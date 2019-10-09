@@ -160,12 +160,10 @@ class GHCProduct extends Product
                 ) {
                     continue;
                 }
-                $image['url'] = $this->getMediaConfig()->getMediaUrl($image['file']);
+                $image['url'] = 'BOBBYHUDGINS' . $this->getMediaConfig()->getMediaUrl($image['file']);
                 $image['id'] = $image['value_id'];
                 $image['path'] = $directory->getAbsolutePath($this->getMediaConfig()->getMediaPath($image['file']));
                 $images->addItem(new \Magento\Framework\DataObject($image));
-
-                echo 'BOBBYHUDGINS:' . $image['url'];
             }
             $this->setData('media_gallery_images', $images);
         }
