@@ -4,18 +4,10 @@
     <body>
         <referenceContainer name="product.info.media">
 
-            <block class="Magento\Framework\View\Element\Template" name="bobby.hudgins"
-                before="-" template="Magento_Catalog::bobbyhudgins.phtml">
-            </block>
-
             <referenceBlock name="product.info.media.image" remove="true"/>
 
-            <block class="Ecell\GHCTheme\Block\GHCGallery" name="product.info.media.image.bob"
-                template="Magento_Catalog::product/view/gallery.phtml" after="bobby.hudgins">
-                <arguments>
-                    <argument name="gallery_options" xsi:type="object">Magento\Catalog\Block\Product\View\GalleryOptions</argument>
-                    <argument name="imageHelper" xsi:type="object">Magento\Catalog\Helper\Image</argument>
-                </arguments>
+            <block class="Ecell\GHCTheme\Block\GHCGallery" name="product.gallery"
+                template="Ecell_GHCTheme::product_gallery.phtml" before="-">
             </block>
 
         </referenceContainer>
