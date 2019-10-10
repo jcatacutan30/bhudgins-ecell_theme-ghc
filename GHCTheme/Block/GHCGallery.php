@@ -14,5 +14,6 @@ class GHCGallery extends \Magento\Catalog\Block\Product\View\Gallery {
         array $data = []
     ) {
         parent::__construct($context, $registring, $data);
+        echo __("HELL YEAH!");
     }
 }
