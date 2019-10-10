@@ -1,7 +1,7 @@
 <?php
 
-namespace \Ecell\GHC\Block;
+namespace \Ecell\GHCTheme\Block;
 
-class GHCGallery extends Magento\Catalog\Block\Product\View\Gallery {
-    
+class GHCGallery extends \Magento\Catalog\Block\Product\View\Gallery {
+
 }
