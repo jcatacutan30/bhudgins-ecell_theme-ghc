@@ -2,7 +2,8 @@
 
 namespace \Ecell\GHCTheme\Block;
 
-class GHCGallery extends \Magento\Catalog\Block\Product\View\Gallery {
+class GHCGallery extends \Magento\Framework\View\Element\Template {
+
     /**
      * @param \Magento\Framework\View\Element\Template\Context $context
      * @param \Magento\Framework\Registry $registry
@@ -10,10 +11,8 @@ class GHCGallery extends \Magento\Catalog\Block\Product\View\Gallery {
      */
     public function __construct(
         \Magento\Framework\View\Element\Template\Context $context,
-        \Magento\Framework\Registry $registry,
         array $data = []
     ) {
-        parent::__construct($context, $registring, $data);
-        echo __("HELL YEAH!");
+        parent::__construct($context, $data);
     }
 }
