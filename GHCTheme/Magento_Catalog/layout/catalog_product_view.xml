@@ -8,7 +8,8 @@
                 before="-" template="Magento_Catalog::bobbyhudgins.phtml">
             </block>
 
-            <block class="Ecell\GHCTheme\Block\GHCGallery" name="product.info.media.image.bob" template="Magento_Catalog::product/view/gallery.phtml">
+            <block class="Ecell\GHCTheme\Block\GHCGallery" name="product.info.media.image.bob"
+                template="Magento_Catalog::product/view/gallery.phtml" before="-">
                 <arguments>
                     <argument name="gallery_options" xsi:type="object">Magento\Catalog\Block\Product\View\GalleryOptions</argument>
                     <argument name="imageHelper" xsi:type="object">Magento\Catalog\Helper\Image</argument>
