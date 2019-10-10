@@ -8,6 +8,8 @@
                 before="-" template="Magento_Catalog::bobbyhudgins.phtml">
             </block>
 
+            <referenceBlock name="product.info.media.image" remove="true"/>
+
             <block class="Ecell\GHCTheme\Block\GHCGallery" name="product.info.media.image.bob"
                 template="Magento_Catalog::product/view/gallery.phtml" before="-">
                 <arguments>
