@@ -6,7 +6,7 @@
 
             <referenceBlock name="product.info.media.image" remove="true"/>
 
-            <block class="Magento\Framework\View\Element\Template" name="product.gallery"
+            <block class="Ecell\GHCTheme\Block\GHCGallery" name="product.gallery"
                 template="Ecell_GHCTheme::product_gallery.phtml" before="-">
             </block>
 
