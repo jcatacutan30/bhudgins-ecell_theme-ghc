@@ -5,4 +5,4 @@
  */
 
 use \Magento\Framework\Component\ComponentRegistrar;
-ComponentRegistrar::register(ComponentRegistrar::THEME, 'frontend/Ecell/theme-GHC', __DIR__);
+ComponentRegistrar::register(ComponentRegistrar::THEME, 'frontend/Ecell/GHCTheme', __DIR__);
