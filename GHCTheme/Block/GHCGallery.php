@@ -1,6 +1,6 @@
 <?php
 
-namespace \Ecell\GHCTheme\Block;
+namespace Ecell\GHCTheme\Block;
 
 class GHCGallery extends extends \Magento\Framework\View\Element\Template
 {
