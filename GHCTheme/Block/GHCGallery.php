@@ -2,21 +2,16 @@
 
 namespace \Ecell\GHCTheme\Block;
 
-class GHCGallery extends \Magento\Framework\View\Element\Template {
-
-    /**
-     * @param \Magento\Framework\View\Element\Template\Context $context
-     * @param \Magento\Framework\Registry $registry
-     * @param array $data
-     */
+class GHCGallery extends extends \Magento\Framework\View\Element\Template
+{
     public function __construct(
-        \Magento\Framework\View\Element\Template\Context $context,
-        array $data = []
-    ) {
-        parent::__construct($context, $data);
+        \Magento\Framework\View\Element\Template\Context $context
+    )
+    {
+        parent::__construct($context);
     }
 
     public function getMessage() {
-        return 'Hello!';
+        return __('Hello!');
     }
 }
