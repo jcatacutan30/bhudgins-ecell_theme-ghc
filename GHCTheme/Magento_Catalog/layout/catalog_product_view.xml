@@ -7,8 +7,7 @@
             <referenceBlock name="product.info.media.image" remove="true"/>
 
             <block class="Ecell\GHC\Block\GHCGallery" name="product.gallery.custom"
-                template="Ecell_GHC::product_gallery.phtml" before="-">
-            </block>
+                template="Ecell_GHC::product_gallery.phtml" before="-"/>
 
         </referenceContainer>
     </body>
