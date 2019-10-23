@@ -5,8 +5,13 @@
  */
 ?>
 <?php /** @var $block \Magento\Swatches\Block\Product\Renderer\Configurable */ ?>
+
+<?php
+    $jsn = $block->getJsonSwatchConfig();
+    $jsn = json_decode($jsn);
+    var_dump($jsn);
+?>
 <div class="swatch-opt" data-role="swatch-options"></div>
-<h1>TEST</h1>
 
 <script type="text/x-magento-init">
     {
