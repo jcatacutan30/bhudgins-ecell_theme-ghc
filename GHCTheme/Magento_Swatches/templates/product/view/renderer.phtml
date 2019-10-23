@@ -7,6 +7,10 @@
 <?php /** @var $block \Magento\Swatches\Block\Product\Renderer\Configurable */ ?>
 
 <?php
+    $jsnCfg = $block->getJsonConfig();
+    $jsnCfg = json_decode($jsnCfg);
+    var_dump($jsnCfg);
+
     $jsn = $block->getJsonSwatchConfig();
     $jsn = json_decode($jsn);
     var_dump($jsn);
