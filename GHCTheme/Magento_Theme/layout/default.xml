@@ -2,13 +2,11 @@
 
 <page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
 
-    <referenceContainer name="main">
-    	<update handle="head-default"/>
-    	<update handle="page-header"/>
-    	<update handle="home-content"/>
-    	<update handle="case-type-content"/>
-    	<update handle="create-your-own-content"/>
-    </referenceContainer>
+    <update handle="head-default"/>
+    <update handle="page-header"/>
+    <update handle="home-content"/>
+    <update handle="case-type-content"/>
+    <update handle="create-your-own-content"/>
 
     <referenceBlock name="logo">
         <arguments>
@@ -17,5 +15,5 @@
             <argument name="logo_img_height" xsi:type="number">50</argument>
         </arguments>
     </referenceBlock>
-    
+
 </page>
