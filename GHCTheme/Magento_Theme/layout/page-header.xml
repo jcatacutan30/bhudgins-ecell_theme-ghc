@@ -10,9 +10,9 @@
 
 			<container name="account_store" htmlTag="div" htmlId="header-account-store">
 				<block name="search_bar" template="Magento_Search::form.mini.phtml" />
-				<block name="user_cart" class="Ecell\GHCTheme\Block\Html\User"
+				<block name="user_cart" class="Ecell\GHC\Block\Html\User"
 						template="Magento_Checkout::minicart.phtml"/>
-				<block name="user_session" class="Ecell\GHCTheme\Block\Html\User"
+				<block name="user_session" class="Ecell\GHC\Block\Html\User"
 						template="Magento_Theme::header/mini_user_session.phtml"/>
 				<block name="store_switcher" class="Magento\Store\Block\Switcher"
 						template="Magento_Theme::header/store_switcher.phtml">
