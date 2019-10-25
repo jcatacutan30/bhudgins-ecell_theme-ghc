@@ -1,0 +1,22 @@
+<div id="home-carousel-container">
+	<div id="home-carousel">
+
+		<img src="<?= $block->getViewFileUrl('images/home-banners/carousel/Game-of-Thrones.jpg') ?>"/>
+		<img src="<?= $block->getViewFileUrl('images/home-banners/carousel/LFC-Champion.jpg') ?>"/>
+		<img src="<?= $block->getViewFileUrl('images/home-banners/carousel/S10.jpg') ?>"/>
+		<img src="<?= $block->getViewFileUrl('images/home-banners/carousel/Premiere-League.jpg') ?>"/>
+		<img src="<?= $block->getViewFileUrl('images/home-banners/carousel/NBA-Champions-2019.jpg') ?>"/>
+		
+	</div>
+</div>
+
+<script>
+$(document).ready(function(){
+  $('#home-carousel').slick({
+	  autoplay: true,
+	  arrows: false,
+	  dots: true,
+	  adaptiveHeight: true
+  });
+});
+</script>
