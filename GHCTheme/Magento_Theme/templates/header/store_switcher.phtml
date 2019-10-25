@@ -1,0 +1,28 @@
+<?php
+
+	$storeCode = $block->getCurrentStoreCode();
+	$countryCode = str_replace('HCD_', '', $storeCode);
+	$countryCode = strtolower($countryCode);
+	
+?>
+
+<div id="header-store-switcher">
+
+	<img src="<?= $block->getViewFileUrl('images/flags/' . $countryCode . '.png'); ?>"/>
+	<svg aria-hidden="true" focusable="false" role="presentation" viewBox="0 0 32 32" class="svg-arrow-down">
+		<path fill="#444" d="M26.984 8.5l1.516 1.617L16 23.5 3.5 10.117 5.008 8.5 16 20.258z"></path>
+	</svg>
+	
+	
+	<div class="dropdown">
+		<?php foreach ($block->getStores() as $store): ?>
+			<?php if ($store->getId() != $block->getCurrentStoreId()): ?>
+				<a class="store" href="<?= $block->escapeUrl($block->getViewModel()->getTargetStoreRedirectUrl($store)) ?>">
+					<?= $block->escapeHtml($store->getName()) ?>
+				</a>
+			<?php endif; ?>
+		<?php endforeach; ?>
+	</div>
+	
+</div>
+

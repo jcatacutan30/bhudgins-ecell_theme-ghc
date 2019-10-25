@@ -1,0 +1,21 @@
+<?php
+
+$categories = [
+    'sports' => 'You yearn for activities that will bring the adrenalin go rushing through your veins.<br>Thus, we came up with these hip and diverse designs that will blend in your active lifestyle.',
+    'entertainment' => 'An hour in front of your screen is never enough for you. In fact, you spend 90% of your 24 hours in front of it.<br>We have here a collection of cool designs that will provide protection while showing off your fandom.',
+    'music' => 'You are not shy to step up and grab the microphone or any other musical instrument whenever there is a chance.<br>And because of that, you definitely deserve to have a mobile back case that will highlight your personality.',
+    'arts' => 'Art, freedom and creativity are what you value most.<br>Browse through our collection of artsy designs that will surely be another eye-catcher.',
+    'fashion' => 'If you are a true blue fashionista, style is the one thing that you never take for granted.<br>You have a knack for the hottest and latest trends in the fashion world. Enjoy browsing through our fashionable designs that you can add up to your ensemble.'
+];
+
+?>
+
+<div id="home-categories">
+    <?php foreach ($categories as $name => $description): ?>
+    	<div class="category">
+    		<span class="title"><?=__($name)?></span>
+    		<span class="description"><?=__($description)?></span>
+            <img src="<?=$block->getViewFileUrl('images/home-banners/' . $name . '.jpg')?>" />
+    	</div>
+    <?php endforeach; ?>
+</div>

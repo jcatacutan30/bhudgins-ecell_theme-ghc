@@ -1,0 +1,9 @@
+
+<div id="header-user-session">
+	<?php if (true): ?>
+		<a href="<?= $block->getLoginURL() ?>"><?=__('Login')?></a>
+	<?php else: ?>
+		Hello, Logged In User!
+	<?php endif; ?>
+
+</div>

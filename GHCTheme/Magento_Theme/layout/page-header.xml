@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+
+	
+	<referenceContainer name="page.wrapper">
+		<container name="header" htmlTag="div" htmlId="header" before="main.content">
+		
+			<block name="hcd_logo" class="Ecell\GHCModule\Block\Html\Logo">
+				<arguments>
+					<argument name="logo_alt" xsi:type="string">Head Case Designs Logo</argument>
+				</arguments>
+			</block>
+			
+			<block name="main_menu" class="Ecell\GHCModule\Block\Html\MainMenu">
+				<arguments>
+					<argument name="menu_type" xsi:type="string">main</argument>
+					<argument name="element_id" xsi:type="string">main-menu</argument>
+				</arguments>
+			</block>
+			
+			<container name="account_store" htmlTag="div" htmlId="header-account-store">
+			
+				<block name="search_bar" template="Magento_Search::form.mini.phtml" />
+				
+				<block name="user_cart" class="Ecell\GHCModule\Block\Html\User"
+						template="Magento_Checkout::minicart.phtml"/>
+					
+				<block name="user_session" class="Ecell\GHCModule\Block\Html\User"
+						template="Magento_Theme::header/mini_user_session.phtml"/>
+				
+				<block name="store_switcher" class="Magento\Store\Block\Switcher"
+						template="Magento_Theme::header/store_switcher.phtml">
+					<arguments>
+						<argument name="view_model" xsi:type="object">Magento\Store\ViewModel\SwitcherUrlProvider</argument>
+					</arguments>
+				</block>
+				
+			</container>
+			
+		</container>
+	</referenceContainer>
+	
+	
+</page>
