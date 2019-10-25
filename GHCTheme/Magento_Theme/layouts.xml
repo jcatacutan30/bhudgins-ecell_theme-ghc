@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<page_layouts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/PageLayout/etc/layouts.xsd">
+    <layout id="home-layout">
+        <label>Home Page</label>
+    </layout>
+    <layout id="case-type-layout">
+        <label>Case Types</label>
+    </layout>
+    <layout id="create-your-own-layout">
+        <label>Create Your Own</label>
+    </layout>
+</page_layouts>
