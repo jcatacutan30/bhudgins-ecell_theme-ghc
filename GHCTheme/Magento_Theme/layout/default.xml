@@ -1,13 +1,6 @@
 <?xml version="1.0"?>
 
 <page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
-
-    <update handle="head-default"/>
-    <update handle="page-header"/>
-    <update handle="home-content"/>
-    <update handle="case-type-content"/>
-    <update handle="create-your-own-content"/>
-
     <referenceBlock name="logo">
         <arguments>
             <argument name="logo_file" xsi:type="string">images/logo.png</argument>
