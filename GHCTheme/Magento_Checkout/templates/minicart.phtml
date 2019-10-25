@@ -1,0 +1,14 @@
+<div id="header-cart">
+
+	<a href="<?= $block->getCartURL() ?>" title="<?= __('My Cart') ?>" id="header-mini-cart">
+		<svg viewBox="0 0 140 128" width="100%">
+			<polyline points="0,10 35,10 50,80 120,80 130,33 65,33"
+				style="fill:none;stroke:black;stroke-width:14" />
+			<circle cx="45" cy="112" r="13"/>
+			<circle cx="120" cy="112" r="13"/>
+		</svg>
+	</a>
+	
+	<span><?= $block->getItemsCount() ?></span>
+	
+</div>

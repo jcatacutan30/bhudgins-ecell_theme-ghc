@@ -1,0 +1,30 @@
+<?php $helper = $this->helper(\Magento\Search\Helper\Data::class); ?>
+
+<div id="header-search-bar">
+
+	<form action="<?= $helper->getResultUrl() ?>" method="get">
+
+		<div class="control">
+		
+			<input type="text" name="<?= $helper->getQueryParamName() ?>"
+				   value="<?= $helper->getEscapedQueryText() ?>"
+				   placeholder="<?= __('Search') ?>"
+				   maxlength="<?= $helper->getMaxQueryLength() ?>"
+				   role="combobox" autocomplete="off"/>
+				   
+			<div id="search_autocomplete" class="search-autocomplete"></div>
+			
+		</div>
+		
+		<button type="submit" title="<?= __('Search') ?>">
+			<svg viewBox="12 12 230 230" width="100%">
+				<circle cx="110" cy="110" r="70"
+					style="fill:none;stroke:black;stroke-width:25" />
+				<polyline points="170,170 230,230"
+					style="fill:none;stroke:black;stroke-width:25" />
+			</svg>
+		</button>
+		
+	</form>
+	
+</div>
