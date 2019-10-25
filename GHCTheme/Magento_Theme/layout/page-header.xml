@@ -12,7 +12,7 @@
 				<block name="search_bar" template="Magento_Search::form.mini.phtml" />
 				<block name="user_cart" class="Ecell\GHCModule\Block\Html\User"
 						template="Magento_Checkout::minicart.phtml"/>
-				<block name="user_session" class="Ecell\GHCModule\Block\Html\User"
+				<block name="user_session" class="Ecell\GHCTheme\Block\Html\User"
 						template="Magento_Theme::header/mini_user_session.phtml"/>
 				<block name="store_switcher" class="Magento\Store\Block\Switcher"
 						template="Magento_Theme::header/store_switcher.phtml">
