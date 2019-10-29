@@ -18,10 +18,7 @@
 
     foreach ($jsn as $key => $val) {
         foreach ($val as $key2 => $val2) {
-            $val2 = (object)(array) $val2;
-            if (substr( $val2['value'], 0, 1 ) === '/') {
-                // $jsn->{$key}->{$key2}['value'] = 'https://elcellonline.com/atg' . $val2['value'];
-            }
+            var_dump($val2);
         }
     }
     $swatchConfig = json_encode($jsn);
