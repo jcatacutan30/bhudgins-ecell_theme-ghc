@@ -19,7 +19,7 @@
     foreach ($jsn as $key => $val) {
         foreach ($val as $key2 => $val2) {
             if (is_object($val2)) {
-                var_dump($val2->value);
+                $jsn->{$key}->{$key2}->value = 'https://elcellonline.com/atg' . $val2->value;
             }
         }
     }
