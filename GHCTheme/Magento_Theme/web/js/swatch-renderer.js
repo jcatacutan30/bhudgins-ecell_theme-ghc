@@ -553,12 +553,12 @@ define([
                     // Color
                     html += '<div class="' + optionClass + ' color" ' + attr +
                         ' style="background: ' + value +
-                        ' no-repeat center; background-size: initial;">' + '' +
+                        ' no-repeat center; background-size: contain;">' + '' +
                         '</div>';
                 } else if (type === 2) {
                     // Image
                     html += '<div class="' + optionClass + ' image" ' + attr +
-                        ' style="background: url(' + value + ') no-repeat center; background-size: initial;width:' +
+                        ' style="background: url(' + value + ') no-repeat center; background-size: contain;width:' +
                         swatchImageWidth + 'px; height:' + swatchImageHeight + 'px">' + '' +
                         '</div>';
                 } else if (type === 3) {
