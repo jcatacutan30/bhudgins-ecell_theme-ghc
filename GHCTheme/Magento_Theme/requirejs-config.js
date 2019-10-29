@@ -10,7 +10,7 @@ var config = {
     map: {
         '*': {
             "Magento_Swatches/js/swatch-renderer" :
-                  "Magento_Theme/js/swatch-renderer"
+                  "Magento_Swatches/js/swatch-renderer"
         }
     }
 };
