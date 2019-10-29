@@ -19,11 +19,12 @@
         foreach ($val as $key2 => $val2) {
             if (is_object($val2) && $val2->type === '1') {
                 $jsn->{$key}->{$key2}->thumb = 'https://elcellonline.com/atg' . $val2->value;
+                $jsn->{$key}->{$key2}->value = 'https://elcellonline.com/atg' . $val2->value;
                 $jsn->{$key}->{$key2}->type = 2;
             }
         }
     }
-    
+
     var_dump($jsn);
     $swatchConfig = json_encode($jsn);
 ?>
