@@ -2,13 +2,6 @@
 <layout xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_layout.xsd">
 
     <update handle="1column"/>
+    <update handle="home-content"/>
 
-    <head>
-        <css src="css/slick.css"/>
-        <css src="css/slick-theme.css"/>
-    </head>
-
-	<referenceContainer name="main.content">
-        <block name="home-carousel" template="Magento_Theme::home/carousel.phtml"></block>
-    </referenceContainer>
 </layout>
