@@ -4,8 +4,10 @@
 
     <head>
         <css src="css/global.css"/>
+        <css src="css/slick.css"/>
+        <css src="css/slick-theme.css"/>
     </head>
-    
+
     <referenceBlock name="logo">
         <arguments>
             <argument name="logo_file" xsi:type="string">images/logo.png</argument>

@@ -9,11 +9,6 @@
         <container name="footer-container" as="footer" before="before.body.end" label="Page Footer Container" htmlTag="footer" htmlClass="page-footer"/>
     </referenceContainer>
 
-    <head>
-        <css src="css/slick.css"/>
-        <css src="css/slick-theme.css"/>
-    </head>
-
     <referenceContainer name="main.content">
         <block name="home.carousel" template="Magento_Theme::home/carousel.phtml"></block>
         <block name="home.categories" template="Magento_Theme::home/categories.phtml"></block>
