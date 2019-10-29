@@ -6,5 +6,11 @@ var config = {
         slick: {
             deps: ['jquery']
         }
+    },
+    map: {
+        '*': {
+            "Magento_Swatches/js/swatch-renderer" :
+                  "Magento_Theme/js/swatch-renderer"
+        }
     }
 };
