@@ -15,8 +15,9 @@
     $jsn = $block->getJsonSwatchConfig();
     $jsn = json_decode($jsn);
 
-    foreach ($jsn as $tmp) {
-        var_dump($tmp);
+    foreach ($jsn as $key => $val) {
+        var_dump($key);
+        var_dump($val);
     }
     $swatchConfig = json_encode($jsn);
 ?>
