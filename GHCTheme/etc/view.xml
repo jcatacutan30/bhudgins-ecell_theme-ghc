@@ -3,16 +3,16 @@
     <media>
         <images module="Magento_Catalog">
             <image id="swatch_image" type="swatch_image">
-                <width>70</width>
-                <height>70</height>
+                <width>60</width>
+                <height>60</height>
             </image>
             <image id="swatch_thumb" type="swatch_thumb">
                 <width>110</width>
                 <height>110</height>
             </image>
             <image id="swatch_image_base" type="swatch_image">
-                <width>70</width>
-                <height>70</height>
+                <width>60</width>
+                <height>60</height>
             </image>
             <image id="swatch_thumb_base" type="swatch_thumb">
                 <width>110</width>
