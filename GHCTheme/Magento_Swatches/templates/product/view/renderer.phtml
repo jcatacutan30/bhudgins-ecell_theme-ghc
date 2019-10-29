@@ -19,7 +19,7 @@
     foreach ($jsn as $key => $val) {
         foreach ($val as $key2 => $val2) {
             $val2 = (array) $val2;
-            var_dump($val2);
+            var_dump($val2["value"]);
             // if (substr( $val2['value'], 0, 1 ) === '/') {
             //     $jsn->{$key}->{$key2}['value'] = 'https://elcellonline.com/atg' . $val2['value'];
             // }
