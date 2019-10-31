@@ -3,7 +3,7 @@
 
     <update handle="1column"/>
 
-    <referenceContainer name="main.content">
+    <referenceContainer name="main">
         <block name="home.carousel" template="Magento_Theme::home/carousel.phtml"></block>
         <block name="home.categories" template="Magento_Theme::home/categories.phtml"></block>
     </referenceContainer>
