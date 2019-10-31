@@ -3,12 +3,6 @@
 
     <update handle="empty"/>
 
-    <referenceContainer name="page.wrapper">
-        <container name="header.container" as="header_container" label="Page Header Container" htmlTag="header" htmlClass="page-header" before="main.content"/>
-        <container name="page.top" as="page_top" label="After Page Header" after="header.container"/>
-        <container name="footer-container" as="footer" before="before.body.end" label="Page Footer Container" htmlTag="footer" htmlClass="page-footer"/>
-    </referenceContainer>
-
     <referenceContainer name="main.content">
         <block name="home.carousel" template="Magento_Theme::home/carousel.phtml"></block>
         <block name="home.categories" template="Magento_Theme::home/categories.phtml"></block>
