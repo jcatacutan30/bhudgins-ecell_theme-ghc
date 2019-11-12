@@ -1,0 +1,11 @@
+# NginX
+rewrite ^/media/catalog/product/cache/([a-zA-Z0-9]+)/([a-zA-Z0-9-\/]+)\.jpg$ https://elcellonline.com/atg/$2.jpg?=$1 last;
+
+# Apache
+RewriteEngine On
+RewriteBase "/pub/media/attribute"
+RewriteRule "swatch/!(swatch_image|swatch_thumb)(.*).(jpg|png|gif)$" "https://elcellonline.com/atg/$1.$2" [R,L]
+
+RewriteEngine on
+RewriteBase "/pub/media/catalog/product"
+RewriteRule "cache/([a-z0-9]+)/(.*).(jpg|png|gif)$" "https://elcellonline.com/atg/$2.$3?$1" [R,L]
