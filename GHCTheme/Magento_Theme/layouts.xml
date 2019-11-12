@@ -10,4 +10,37 @@
     <layout id="create-your-own-layout">
         <label>Create Your Own</label>
     </layout>
+    <layout id="about-us-layout">
+        <label>About Us</label>
+    </layout>
+    <layout id="history-layout">
+        <label>History</label>
+    </layout>
+    <layout id="our-people-layout">
+        <label>Our People</label>
+    </layout>
+    <layout id="location-layout">
+        <label>Location</label>
+    </layout>
+    <layout id="careers-layout">
+        <label>Careers</label>
+    </layout>
+    <layout id="faqs-layout">
+        <label>FAQs</label>
+    </layout>
+    <layout id="resellers-layout">
+        <label>Resellers</label>
+    </layout>
+    <layout id="payment-options-layout">
+        <label>Payment Options</label>
+    </layout>
+    <layout id="shipping-and-returns-layout">
+        <label>Shipping &amp; Returns</label>
+    </layout>
+    <layout id="terms-of-use-layout">
+        <label>Terms of Use</label>
+    </layout>
+    <layout id="privacy-policy-layout">
+        <label>Privacy Policy</label>
+    </layout>
 </page_layouts>
